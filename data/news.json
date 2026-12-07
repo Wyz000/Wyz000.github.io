@@ -13,19 +13,15 @@
   {
     "date": "2026-11",
     "label": "Nov. 2026",
-    "text": "Our paper “A Hierarchical Onboard Vision-Language-Navigation Framework for Aerial Robots in Complex Environments” is now published in IEEE T-RO! The project page and arXiv preprint are available.",
+    "text": "Our paper on onboard aerial vision-language navigation is published in IEEE T-RO! The project page is available.",
     "links": [
       {
-        "label": "A Hierarchical Onboard Vision-Language-Navigation Framework for Aerial Robots in Complex Environments",
+        "label": "onboard aerial vision-language navigation",
         "url": "https://ieeexplore.ieee.org/document/11803153"
       },
       {
         "label": "project page",
         "url": "https://wyz000.github.io/VLN-AR/"
-      },
-      {
-        "label": "arXiv preprint",
-        "url": "https://arxiv.org/abs/2611.23930"
       }
     ],
     "emphasis": [
